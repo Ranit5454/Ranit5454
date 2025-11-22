@@ -139,14 +139,6 @@ Hey there! I'm **Ranit Das**, a passionate 2nd year B.Tech student from Kolkata,
 
 <br/>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ranit5454&theme=algolia&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies" />
-</p>
-
-<br/>
-
 ## 🎯 Featured Projects
 
 <div align="center">
